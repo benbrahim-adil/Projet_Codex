@@ -1,0 +1,4 @@
+[ACTION] 2026-03-15T18:36:40.435Z deletePayment triggered
+[ACTION] 2026-03-15T18:36:40.652Z Attempting to delete paymentId: bb173e01-cf7d-4e28-bbee-64e01e093cf8 for schoolId: 9ced2648-9829-4103-984a-4e831496181a
+[ACTION] 2026-03-15T18:36:40.768Z Payment found: true, currentSchool: 9ced2648-9829-4103-984a-4e831496181a
+[ACTION] 2026-03-15T18:36:40.869Z Delete successful, revalidating and redirecting
